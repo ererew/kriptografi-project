@@ -1,8 +1,8 @@
 # Project Akhir Praktikum Kriptografi — S-DES
 
-## Identitas (lengkapi sebelum dikumpulkan)
-- Nama: [Nama lengkap]
-- NIM: [NIM]
+## Identitas
+- Nama: Muhammad Reyhan Fachrurozi
+- NPM: 140810255501
 - Kelompok: Mandiri
 - Algoritma: S-DES
 - Bahasa: Python
