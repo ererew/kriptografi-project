@@ -28,6 +28,3 @@ Tidak perlu memasang library kriptografi. GUI memakai Tkinter yang umumnya diser
 ## Contoh uji awal
 Plaintext `11010111`, kunci `1010000010`, ciphertext contoh `10101000`.
 Klik **Uji Test Vector**, kemudian klik **Dekripsi** untuk memeriksa plaintext kembali.
-
-## Catatan wajib sebelum pengumpulan
-PPT Pertemuan 12 menyebut test vector pada Bagian 4 Panduan Project, tetapi tabel test vector tidak ada di PPT. Cocokkan contoh uji di atas dengan panduan resmi dosen. Isi nama/NIM dan tambahkan screenshot aplikasi yang benar-benar dijalankan di laptop.
