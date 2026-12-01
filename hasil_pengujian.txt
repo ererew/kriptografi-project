@@ -1,0 +1,9 @@
+UJI INTERNAL S-DES
+Plaintext: 11010111
+Key: 1010000010
+Ciphertext: 10101000
+Hasil dekripsi: 11010111
+Status: LULUS
+Trace enkripsi: 46 baris
+Trace dekripsi: 46 baris
+Catatan: cocokkan test vector dengan Bagian 4 Panduan Project resmi.
